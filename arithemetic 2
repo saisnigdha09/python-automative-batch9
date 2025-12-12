@@ -1,0 +1,17 @@
+# /, //, ** and % operators in Python
+
+# Taking two numbers
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+# Division
+print("a / b =", a / b)
+
+# Floor Division
+print("a // b =", a // b)
+
+# Exponent
+print("a ** b =", a ** b)
+
+# Modulus 
+print("a%b=",a%b)

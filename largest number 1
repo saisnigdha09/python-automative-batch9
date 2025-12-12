@@ -1,0 +1,6 @@
+numbers = [20, 36 ,87, 44, 56]
+big = numbers [0]
+for x in numbers :
+    if x > big :
+        big = x
+print("largest is:", big )
